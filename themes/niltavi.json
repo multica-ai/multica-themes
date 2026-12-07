@@ -1,0 +1,8 @@
+{
+  "id": "niltavi",
+  "name": "Niltavi",
+  "author": "YarinZ",
+  "repo": "yarin-zhang/multica-theme-niltavi",
+  "description": "Warm paper and forest ink with a niltava-blue accent, hairlines instead of shadows. Follows the Niltavi UI palette in light and dark.",
+  "modes": ["light", "dark"]
+}
