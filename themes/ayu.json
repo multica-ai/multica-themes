@@ -1,0 +1,11 @@
+{
+  "id": "ayu",
+  "name": "Ayu",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-ayu",
+  "description": "Ayu Light and Dark with amber accents.",
+  "modes": [
+    "dark",
+    "light"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "night-owl",
+  "name": "Night Owl",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-night-owl",
+  "description": "Night Owl and Light Owl with violet accents and clear code.",
+  "modes": [
+    "dark",
+    "light"
+  ]
+}

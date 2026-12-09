@@ -1,0 +1,11 @@
+{
+  "id": "gruvbox",
+  "name": "Gruvbox",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-gruvbox",
+  "description": "Gruvbox warm cream and charcoal with earthy accents.",
+  "modes": [
+    "dark",
+    "light"
+  ]
+}

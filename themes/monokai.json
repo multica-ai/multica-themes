@@ -1,0 +1,10 @@
+{
+  "id": "monokai",
+  "name": "Monokai",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-monokai",
+  "description": "Classic MIT-licensed Microsoft Monokai: olive charcoal and vivid syntax.",
+  "modes": [
+    "dark"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tokyo-night",
+  "name": "Tokyo Night",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-tokyo-night",
+  "description": "Tokyo Night blue and violet in its original light and night palettes.",
+  "modes": [
+    "dark",
+    "light"
+  ]
+}

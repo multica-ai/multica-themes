@@ -1,0 +1,11 @@
+{
+  "id": "solarized",
+  "name": "Solarized",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-solarized",
+  "description": "Solarized light and dark with its original balanced hues.",
+  "modes": [
+    "dark",
+    "light"
+  ]
+}

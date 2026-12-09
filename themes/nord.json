@@ -1,0 +1,10 @@
+{
+  "id": "nord",
+  "name": "Nord",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-nord",
+  "description": "Nord polar blues, snow-white text and frost accents.",
+  "modes": [
+    "dark"
+  ]
+}

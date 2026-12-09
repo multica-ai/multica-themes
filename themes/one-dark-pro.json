@@ -1,0 +1,10 @@
+{
+  "id": "one-dark-pro",
+  "name": "One Dark Pro",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-one-dark-pro",
+  "description": "Atom-inspired charcoal with blue accents and colorful code.",
+  "modes": [
+    "dark"
+  ]
+}

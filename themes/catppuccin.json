@@ -1,0 +1,11 @@
+{
+  "id": "catppuccin",
+  "name": "Catppuccin",
+  "author": "Danila Katalshov",
+  "repo": "ADanMan/multica-theme-catppuccin",
+  "description": "Catppuccin Latte and Mocha with mauve accents.",
+  "modes": [
+    "light",
+    "dark"
+  ]
+}
