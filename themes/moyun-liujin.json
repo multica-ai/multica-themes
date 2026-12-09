@@ -1,0 +1,10 @@
+{
+  "id": "moyun-liujin",
+  "name": "墨韵鎏金",
+  "author": "lei.yu",
+  "repo": "danerge-ray/multica-theme-moyun-liujin",
+  "description": "墨黑为底、金墨为字的东方轻奢主题。深色模式为流动的鎏金墨迹，浅色模式为宣纸上的沉金笔触。",
+  "modes": [
+    "light","dark"
+  ]
+}
