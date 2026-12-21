@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T17:19:47.745Z",
+  "generated_at": "2026-12-21T18:21:01.396Z",
   "themes": [
     {
       "id": "linen",
@@ -20,8 +20,8 @@
         "size": 1099
       },
       "screenshots": {
-        "light": "screenshots/linen/light-04a9df155929.png",
-        "dark": "screenshots/linen/dark-63d593c97c44.png"
+        "light": "screenshots/linen/light-317c15243b95.png",
+        "dark": "screenshots/linen/dark-4a6c0ba37624.png"
       },
       "updated_at": "2026-11-10T11:22:36Z"
     },
@@ -43,8 +43,8 @@
         "size": 2337
       },
       "screenshots": {
-        "light": "screenshots/flexoki/light-4b94b82afdef.png",
-        "dark": "screenshots/flexoki/dark-676bd1f25a63.png"
+        "light": "screenshots/flexoki/light-eff8d25b9b41.png",
+        "dark": "screenshots/flexoki/dark-29ecf8be5197.png"
       },
       "updated_at": "2026-11-10T16:12:09Z"
     },
@@ -181,8 +181,8 @@
         "size": 186824
       },
       "screenshots": {
-        "light": "screenshots/fatfish-deepsea/light-020f1cbb50b3.png",
-        "dark": "screenshots/fatfish-deepsea/dark-378bfe772d1c.png"
+        "light": "screenshots/fatfish-deepsea/light-408d3ba79b62.png",
+        "dark": "screenshots/fatfish-deepsea/dark-98680808c57e.png"
       },
       "updated_at": "2026-11-18T01:50:04Z"
     },
@@ -250,8 +250,8 @@
         "size": 1825
       },
       "screenshots": {
-        "light": "screenshots/cobalt/light-e071d148323e.png",
-        "dark": "screenshots/cobalt/dark-bbb3cd2603c8.png"
+        "light": "screenshots/cobalt/light-0d23c4b1f564.png",
+        "dark": "screenshots/cobalt/dark-69f836d2f893.png"
       },
       "updated_at": "2026-11-22T05:47:21Z"
     },
@@ -273,8 +273,8 @@
         "size": 42003
       },
       "screenshots": {
-        "light": "screenshots/niltavi/light-88cf94ed0639.png",
-        "dark": "screenshots/niltavi/dark-9dab0408b8ec.png"
+        "light": "screenshots/niltavi/light-e370c4f1a35e.png",
+        "dark": "screenshots/niltavi/dark-9160f8425443.png"
       },
       "updated_at": "2026-12-07T05:51:01Z"
     },
@@ -296,8 +296,8 @@
         "size": 2171
       },
       "screenshots": {
-        "light": "screenshots/blueprint/light-54b957cfc210.png",
-        "dark": "screenshots/blueprint/dark-3d2972b03d74.png"
+        "light": "screenshots/blueprint/light-39b83cc14085.png",
+        "dark": "screenshots/blueprint/dark-50db6029b5ef.png"
       },
       "updated_at": "2026-12-21T10:45:15Z"
     },
@@ -319,8 +319,8 @@
         "size": 2419
       },
       "screenshots": {
-        "light": "screenshots/github/light-4e3670d8b879.png",
-        "dark": "screenshots/github/dark-de11b55787bc.png"
+        "light": "screenshots/github/light-48f664bdbdcd.png",
+        "dark": "screenshots/github/dark-46b58fe695a7.png"
       },
       "updated_at": "2026-12-21T10:45:10Z"
     },
@@ -342,8 +342,8 @@
         "size": 3185
       },
       "screenshots": {
-        "light": "screenshots/notion/light-7a5ab1a16ace.png",
-        "dark": "screenshots/notion/dark-4efdf32a79d2.png"
+        "light": "screenshots/notion/light-3f3f5397294b.png",
+        "dark": "screenshots/notion/dark-4aca42972540.png"
       },
       "updated_at": "2026-12-21T10:45:29Z"
     },
@@ -365,8 +365,8 @@
         "size": 5098
       },
       "screenshots": {
-        "light": "screenshots/pop/light-64cc74bf6843.png",
-        "dark": "screenshots/pop/dark-7cf3357dae44.png"
+        "light": "screenshots/pop/light-d316e6371243.png",
+        "dark": "screenshots/pop/dark-776360621544.png"
       },
       "updated_at": "2026-12-21T10:44:49Z"
     },
@@ -388,8 +388,8 @@
         "size": 3065
       },
       "screenshots": {
-        "dark": "screenshots/ayu/dark-8e0b78d553d6.png",
-        "light": "screenshots/ayu/light-fbd433e2e444.png"
+        "dark": "screenshots/ayu/dark-89c7f4f9f4ae.png",
+        "light": "screenshots/ayu/light-3be6e63e259e.png"
       },
       "updated_at": "2026-12-09T12:39:28Z"
     },
@@ -411,8 +411,8 @@
         "size": 3164
       },
       "screenshots": {
-        "light": "screenshots/catppuccin/light-0e5408b8f63d.png",
-        "dark": "screenshots/catppuccin/dark-dabce30871b1.png"
+        "light": "screenshots/catppuccin/light-5e35dc35b9f8.png",
+        "dark": "screenshots/catppuccin/dark-fc5d110d3fd2.png"
       },
       "updated_at": "2026-12-09T12:38:20Z"
     },
@@ -433,7 +433,7 @@
         "size": 2470
       },
       "screenshots": {
-        "dark": "screenshots/dracula/dark-00429abda3ae.png"
+        "dark": "screenshots/dracula/dark-d1fbc2c290e3.png"
       },
       "updated_at": "2026-12-09T12:37:45Z"
     },
@@ -455,8 +455,8 @@
         "size": 3229
       },
       "screenshots": {
-        "dark": "screenshots/gruvbox/dark-31fae20ff03c.png",
-        "light": "screenshots/gruvbox/light-b08d58cfc3fa.png"
+        "dark": "screenshots/gruvbox/dark-04e023b2ae5c.png",
+        "light": "screenshots/gruvbox/light-315d5ca58c2d.png"
       },
       "updated_at": "2026-12-09T12:39:58Z"
     },
@@ -477,7 +477,7 @@
         "size": 2600
       },
       "screenshots": {
-        "dark": "screenshots/monokai/dark-8ee25eae830f.png"
+        "dark": "screenshots/monokai/dark-bb04cd25a129.png"
       },
       "updated_at": "2026-12-09T12:39:46Z"
     },
@@ -499,8 +499,8 @@
         "size": 3057
       },
       "screenshots": {
-        "dark": "screenshots/night-owl/dark-4bb9228c2056.png",
-        "light": "screenshots/night-owl/light-0ae568fbd73a.png"
+        "dark": "screenshots/night-owl/dark-e371137fed61.png",
+        "light": "screenshots/night-owl/light-e356999394f3.png"
       },
       "updated_at": "2026-12-09T12:38:42Z"
     },
@@ -521,7 +521,7 @@
         "size": 2567
       },
       "screenshots": {
-        "dark": "screenshots/nord/dark-14cf5de58f4c.png"
+        "dark": "screenshots/nord/dark-30360df03cba.png"
       },
       "updated_at": "2026-12-09T12:39:07Z"
     },
@@ -542,7 +542,7 @@
         "size": 2505
       },
       "screenshots": {
-        "dark": "screenshots/one-dark-pro/dark-50c06f7d1056.png"
+        "dark": "screenshots/one-dark-pro/dark-b3c9fe28c18a.png"
       },
       "updated_at": "2026-12-09T12:37:30Z"
     },
@@ -564,8 +564,8 @@
         "size": 3134
       },
       "screenshots": {
-        "dark": "screenshots/solarized/dark-70cc8ccb1dec.png",
-        "light": "screenshots/solarized/light-325280799c16.png"
+        "dark": "screenshots/solarized/dark-b8835b25cba3.png",
+        "light": "screenshots/solarized/light-e3dd38941095.png"
       },
       "updated_at": "2026-12-09T12:40:11Z"
     },
@@ -587,8 +587,8 @@
         "size": 2964
       },
       "screenshots": {
-        "dark": "screenshots/tokyo-night/dark-de5da2bf8438.png",
-        "light": "screenshots/tokyo-night/light-2ded55678ec9.png"
+        "dark": "screenshots/tokyo-night/dark-829937dc518c.png",
+        "light": "screenshots/tokyo-night/light-c09843ac3a87.png"
       },
       "updated_at": "2026-12-09T12:37:58Z"
     }
