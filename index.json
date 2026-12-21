@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T11:19:36.522Z",
+  "generated_at": "2026-12-21T11:24:25.127Z",
   "themes": [
     {
       "id": "linen",
@@ -182,7 +182,7 @@
       },
       "screenshots": {
         "light": "screenshots/fatfish-deepsea/light-8a129032c86d.png",
-        "dark": "screenshots/fatfish-deepsea/dark-288c769d10c9.png"
+        "dark": "screenshots/fatfish-deepsea/dark-1e4c6f95b4b7.png"
       },
       "updated_at": "2026-11-18T01:50:04Z"
     },
@@ -369,6 +369,228 @@
         "dark": "screenshots/pop/dark-7cf3357dae44.png"
       },
       "updated_at": "2026-12-21T10:44:49Z"
+    },
+    {
+      "id": "ayu",
+      "name": "Ayu",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-ayu",
+      "description": "Ayu Light and Dark with amber accents.",
+      "modes": [
+        "dark",
+        "light"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-ayu/releases/download/v1.0.0/theme.zip",
+        "sha256": "2c52b95b8bd69a765760ba5c64eb95f7f913dcfbc5900040030008eae213d9ad",
+        "size": 3065
+      },
+      "screenshots": {
+        "dark": "screenshots/ayu/dark-2b55dab5f99c.png",
+        "light": "screenshots/ayu/light-9cb499798530.png"
+      },
+      "updated_at": "2026-12-09T12:39:28Z"
+    },
+    {
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-catppuccin",
+      "description": "Catppuccin Latte and Mocha with mauve accents.",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-catppuccin/releases/download/v1.0.0/theme.zip",
+        "sha256": "f57e054f9e83cf2fe0210284567278102c1aedd3da4c1c8cd29a771940183231",
+        "size": 3164
+      },
+      "screenshots": {
+        "light": "screenshots/catppuccin/light-e58a26bb863c.png",
+        "dark": "screenshots/catppuccin/dark-f36a678a39b1.png"
+      },
+      "updated_at": "2026-12-09T12:38:20Z"
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-dracula",
+      "description": "Dracula purple, pink and mint on charcoal.",
+      "modes": [
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-dracula/releases/download/v1.0.0/theme.zip",
+        "sha256": "bf9d11b4de7987f230966f8a3572833555fa834b675d7df8cdc9df8bf0de5e53",
+        "size": 2470
+      },
+      "screenshots": {
+        "dark": "screenshots/dracula/dark-029ab7b337a6.png"
+      },
+      "updated_at": "2026-12-09T12:37:45Z"
+    },
+    {
+      "id": "gruvbox",
+      "name": "Gruvbox",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-gruvbox",
+      "description": "Gruvbox warm cream and charcoal with earthy accents.",
+      "modes": [
+        "dark",
+        "light"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-gruvbox/releases/download/v1.0.0/theme.zip",
+        "sha256": "da0d2fcce9face59ffb89df129c7245ef902d546d1c071ff8f9df23f3f4e35c8",
+        "size": 3229
+      },
+      "screenshots": {
+        "dark": "screenshots/gruvbox/dark-657ad1305b77.png",
+        "light": "screenshots/gruvbox/light-c6c21dc5e2fd.png"
+      },
+      "updated_at": "2026-12-09T12:39:58Z"
+    },
+    {
+      "id": "monokai",
+      "name": "Monokai",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-monokai",
+      "description": "Classic MIT-licensed Microsoft Monokai: olive charcoal and vivid syntax.",
+      "modes": [
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-monokai/releases/download/v1.0.0/theme.zip",
+        "sha256": "001574bddb97a60c702bb720165b1ff00c44f52f5748659bf8e83d00a3a1c6c8",
+        "size": 2600
+      },
+      "screenshots": {
+        "dark": "screenshots/monokai/dark-00240f708cbb.png"
+      },
+      "updated_at": "2026-12-09T12:39:46Z"
+    },
+    {
+      "id": "night-owl",
+      "name": "Night Owl",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-night-owl",
+      "description": "Night Owl and Light Owl with violet accents and clear code.",
+      "modes": [
+        "dark",
+        "light"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-night-owl/releases/download/v1.0.0/theme.zip",
+        "sha256": "84d450fdba34820813892b588603d6bc9704b42c93074749e57e834051365680",
+        "size": 3057
+      },
+      "screenshots": {
+        "dark": "screenshots/night-owl/dark-cc4fac8d9384.png",
+        "light": "screenshots/night-owl/light-a5b4592e7959.png"
+      },
+      "updated_at": "2026-12-09T12:38:42Z"
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-nord",
+      "description": "Nord polar blues, snow-white text and frost accents.",
+      "modes": [
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-nord/releases/download/v1.0.0/theme.zip",
+        "sha256": "2bb4bafedecfb0ef91571adf4a721fe089bbfe44188474278274ca09bbb5c859",
+        "size": 2567
+      },
+      "screenshots": {
+        "dark": "screenshots/nord/dark-68502b627c39.png"
+      },
+      "updated_at": "2026-12-09T12:39:07Z"
+    },
+    {
+      "id": "one-dark-pro",
+      "name": "One Dark Pro",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-one-dark-pro",
+      "description": "Atom-inspired charcoal with blue accents and colorful code.",
+      "modes": [
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-one-dark-pro/releases/download/v1.0.0/theme.zip",
+        "sha256": "685b300224f503a18da08f99afbcac484e0104c56c1bf08689b81f9bd1f0ab88",
+        "size": 2505
+      },
+      "screenshots": {
+        "dark": "screenshots/one-dark-pro/dark-a90355ba3227.png"
+      },
+      "updated_at": "2026-12-09T12:37:30Z"
+    },
+    {
+      "id": "solarized",
+      "name": "Solarized",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-solarized",
+      "description": "Solarized light and dark with its original balanced hues.",
+      "modes": [
+        "dark",
+        "light"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-solarized/releases/download/v1.0.0/theme.zip",
+        "sha256": "3416d96a60d87a21b50723bc29e54c7947e005cbe6d4585399989db03fc2168f",
+        "size": 3134
+      },
+      "screenshots": {
+        "dark": "screenshots/solarized/dark-01bcd9b3dfdc.png",
+        "light": "screenshots/solarized/light-228062211811.png"
+      },
+      "updated_at": "2026-12-09T12:40:11Z"
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "author": "Danila Katalshov",
+      "repo": "ADanMan/multica-theme-tokyo-night",
+      "description": "Tokyo Night blue and violet in its original light and night palettes.",
+      "modes": [
+        "dark",
+        "light"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/ADanMan/multica-theme-tokyo-night/releases/download/v1.0.0/theme.zip",
+        "sha256": "e03df0091bdd606d1ae249bc80d0b055229da3ed728170f3fda90764943017e8",
+        "size": 2964
+      },
+      "screenshots": {
+        "dark": "screenshots/tokyo-night/dark-6fb75743b56d.png",
+        "light": "screenshots/tokyo-night/light-212a1581368f.png"
+      },
+      "updated_at": "2026-12-09T12:37:58Z"
     }
   ]
 }
