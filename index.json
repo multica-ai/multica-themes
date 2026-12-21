@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T08:25:27.833Z",
+  "generated_at": "2026-12-21T11:16:30.556Z",
   "themes": [
     {
       "id": "linen",
@@ -182,7 +182,7 @@
       },
       "screenshots": {
         "light": "screenshots/fatfish-deepsea/light-8a129032c86d.png",
-        "dark": "screenshots/fatfish-deepsea/dark-288c769d10c9.png"
+        "dark": "screenshots/fatfish-deepsea/dark-3d08a6c45816.png"
       },
       "updated_at": "2026-11-18T01:50:04Z"
     },
@@ -277,6 +277,98 @@
         "dark": "screenshots/niltavi/dark-f77275e88619.png"
       },
       "updated_at": "2026-12-07T05:51:01Z"
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "author": "Multica",
+      "repo": "multica-ai/multica-blueprint",
+      "description": "Inspired by Palantir Blueprint 5: dense rows, crisp 2px corners, square tags and primary intent blue.",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/multica-ai/multica-blueprint/releases/download/v1.0.0/theme.zip",
+        "sha256": "44d9c078fb08dbe8de9abe72cc29fb3a615385b8088629b8906b12672fcc4540",
+        "size": 2171
+      },
+      "screenshots": {
+        "light": "screenshots/blueprint/light-9994045020fd.png",
+        "dark": "screenshots/blueprint/dark-61635a3d39a8.png"
+      },
+      "updated_at": "2026-12-21T10:45:15Z"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "author": "Multica",
+      "repo": "multica-ai/multica-github",
+      "description": "Inspired by GitHub Primer: cool greys, green primary actions, blue links and markdown-body content.",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/multica-ai/multica-github/releases/download/v1.0.0/theme.zip",
+        "sha256": "56cd932cd0f67e03d5b17ab402830f36341d25ab310e9b6e477b766172c34e66",
+        "size": 2419
+      },
+      "screenshots": {
+        "light": "screenshots/github/light-36f64d2158ab.png",
+        "dark": "screenshots/github/dark-218406f70bc2.png"
+      },
+      "updated_at": "2026-12-21T10:45:10Z"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "author": "Multica",
+      "repo": "multica-ai/multica-notion",
+      "description": "Warm greys, quiet sidebar, borderless boards with lifted cards, red inline code and Default / Serif / Mono page fonts.",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/multica-ai/multica-notion/releases/download/v1.0.0/theme.zip",
+        "sha256": "1da3d9dc512edec002c93e38844c4c8f79dc6de5e3fa8d5fdbf83b987e126432",
+        "size": 3185
+      },
+      "screenshots": {
+        "light": "screenshots/notion/light-383e22fe78be.png",
+        "dark": "screenshots/notion/dark-763b998be41a.png"
+      },
+      "updated_at": "2026-12-21T10:45:29Z"
+    },
+    {
+      "id": "pop",
+      "name": "Pop",
+      "author": "Multica",
+      "repo": "multica-ai/multica-pop",
+      "description": "Warm paper canvas, ink outlines, hard offset shadows and customizable signal colors.",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/multica-ai/multica-pop/releases/download/v1.0.0/theme.zip",
+        "sha256": "1772705c456ed007c45850736d7d7a614ac3717058a6e84fda6ba145d8584793",
+        "size": 5098
+      },
+      "screenshots": {
+        "light": "screenshots/pop/light-64cc74bf6843.png",
+        "dark": "screenshots/pop/dark-7cf3357dae44.png"
+      },
+      "updated_at": "2026-12-21T10:44:49Z"
     }
   ]
 }
