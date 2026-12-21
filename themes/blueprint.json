@@ -1,0 +1,8 @@
+{
+  "id": "blueprint",
+  "name": "Blueprint",
+  "author": "Multica",
+  "repo": "multica-ai/multica-blueprint",
+  "description": "Inspired by Palantir Blueprint 5: dense rows, crisp 2px corners, square tags and primary intent blue.",
+  "modes": ["light", "dark"]
+}

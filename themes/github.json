@@ -1,0 +1,8 @@
+{
+  "id": "github",
+  "name": "GitHub",
+  "author": "Multica",
+  "repo": "multica-ai/multica-github",
+  "description": "Inspired by GitHub Primer: cool greys, green primary actions, blue links and markdown-body content.",
+  "modes": ["light", "dark"]
+}

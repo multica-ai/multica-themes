@@ -1,0 +1,8 @@
+{
+  "id": "pop",
+  "name": "Pop",
+  "author": "Multica",
+  "repo": "multica-ai/multica-pop",
+  "description": "Warm paper canvas, ink outlines, hard offset shadows and customizable signal colors.",
+  "modes": ["light", "dark"]
+}

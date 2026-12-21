@@ -1,0 +1,8 @@
+{
+  "id": "notion",
+  "name": "Notion",
+  "author": "Multica",
+  "repo": "multica-ai/multica-notion",
+  "description": "Warm greys, quiet sidebar, borderless boards with lifted cards, red inline code and Default / Serif / Mono page fonts.",
+  "modes": ["light", "dark"]
+}
