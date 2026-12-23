@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T16:21:23.807Z",
+  "generated_at": "2026-12-23T12:24:44.124Z",
   "themes": [
     {
       "id": "linen",
@@ -20,8 +20,8 @@
         "size": 1099
       },
       "screenshots": {
-        "light": "screenshots/linen/light-31d65fa6ac9f.png",
-        "dark": "screenshots/linen/dark-af3cd780e2ab.png"
+        "light": "screenshots/linen/light-767c05df1ac4.png",
+        "dark": "screenshots/linen/dark-be6fa0265c17.png"
       },
       "updated_at": "2026-11-10T11:22:36Z"
     },
@@ -112,8 +112,8 @@
         "size": 5923
       },
       "screenshots": {
-        "light": "screenshots/atelier/light-007e38a25d68.png",
-        "dark": "screenshots/atelier/dark-c6e6a051f761.png"
+        "light": "screenshots/atelier/light-673f59e7fa02.png",
+        "dark": "screenshots/atelier/dark-d7c5359613a5.png"
       },
       "updated_at": "2026-11-16T10:08:28Z"
     },
@@ -204,8 +204,8 @@
         "size": 30597
       },
       "screenshots": {
-        "light": "screenshots/braun/light-4c800a3796bd.png",
-        "dark": "screenshots/braun/dark-79d9c0bc2329.png"
+        "light": "screenshots/braun/light-2b0f65d7deea.png",
+        "dark": "screenshots/braun/dark-e1c7c0c5c935.png"
       },
       "updated_at": "2026-11-23T09:02:48Z"
     },
@@ -273,8 +273,8 @@
         "size": 42003
       },
       "screenshots": {
-        "light": "screenshots/niltavi/light-f80c607252aa.png",
-        "dark": "screenshots/niltavi/dark-9b9714add79a.png"
+        "light": "screenshots/niltavi/light-1890b544e2ef.png",
+        "dark": "screenshots/niltavi/dark-1b9a33c58b4b.png"
       },
       "updated_at": "2026-12-07T05:51:01Z"
     },
@@ -296,8 +296,8 @@
         "size": 2171
       },
       "screenshots": {
-        "light": "screenshots/blueprint/light-3f307b7793ac.png",
-        "dark": "screenshots/blueprint/dark-a7c1401727de.png"
+        "light": "screenshots/blueprint/light-2beb88799c3c.png",
+        "dark": "screenshots/blueprint/dark-4bf5bb7034cc.png"
       },
       "updated_at": "2026-12-21T10:45:15Z"
     },
@@ -319,8 +319,8 @@
         "size": 2419
       },
       "screenshots": {
-        "light": "screenshots/github/light-879c47fa6263.png",
-        "dark": "screenshots/github/dark-0701a76357dd.png"
+        "light": "screenshots/github/light-e9b3d176184f.png",
+        "dark": "screenshots/github/dark-e3ec389076e0.png"
       },
       "updated_at": "2026-12-21T10:45:10Z"
     },
@@ -342,8 +342,8 @@
         "size": 3185
       },
       "screenshots": {
-        "light": "screenshots/notion/light-dacf418c1576.png",
-        "dark": "screenshots/notion/dark-a7aadfbf4212.png"
+        "light": "screenshots/notion/light-4086284c7809.png",
+        "dark": "screenshots/notion/dark-3d3ed71178bd.png"
       },
       "updated_at": "2026-12-21T10:45:29Z"
     },
@@ -365,8 +365,8 @@
         "size": 5098
       },
       "screenshots": {
-        "light": "screenshots/pop/light-c63c46be4632.png",
-        "dark": "screenshots/pop/dark-216a3396a0d3.png"
+        "light": "screenshots/pop/light-c1d0c4018e21.png",
+        "dark": "screenshots/pop/dark-fccb82c3d054.png"
       },
       "updated_at": "2026-12-21T10:44:49Z"
     },
@@ -433,7 +433,7 @@
         "size": 2470
       },
       "screenshots": {
-        "dark": "screenshots/dracula/dark-ebd063f50e7d.png"
+        "dark": "screenshots/dracula/dark-8c66409ba6d3.png"
       },
       "updated_at": "2026-12-09T12:37:45Z"
     },
@@ -477,7 +477,7 @@
         "size": 2600
       },
       "screenshots": {
-        "dark": "screenshots/monokai/dark-df3dfe1811c3.png"
+        "dark": "screenshots/monokai/dark-c433fe9cd488.png"
       },
       "updated_at": "2026-12-09T12:39:46Z"
     },
@@ -521,7 +521,7 @@
         "size": 2567
       },
       "screenshots": {
-        "dark": "screenshots/nord/dark-ec0bdb7a893e.png"
+        "dark": "screenshots/nord/dark-6cf3c618fcdf.png"
       },
       "updated_at": "2026-12-09T12:39:07Z"
     },
@@ -542,7 +542,7 @@
         "size": 2505
       },
       "screenshots": {
-        "dark": "screenshots/one-dark-pro/dark-a3fafb564577.png"
+        "dark": "screenshots/one-dark-pro/dark-28854e9489ae.png"
       },
       "updated_at": "2026-12-09T12:37:30Z"
     },
