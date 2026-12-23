@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T12:24:44.124Z",
+  "generated_at": "2026-12-23T17:19:25.699Z",
   "themes": [
     {
       "id": "linen",
@@ -204,8 +204,8 @@
         "size": 30597
       },
       "screenshots": {
-        "light": "screenshots/braun/light-2b0f65d7deea.png",
-        "dark": "screenshots/braun/dark-e1c7c0c5c935.png"
+        "light": "screenshots/braun/light-ab8f6533ee04.png",
+        "dark": "screenshots/braun/dark-bdcde50d528c.png"
       },
       "updated_at": "2026-11-23T09:02:48Z"
     },
@@ -319,8 +319,8 @@
         "size": 2419
       },
       "screenshots": {
-        "light": "screenshots/github/light-e9b3d176184f.png",
-        "dark": "screenshots/github/dark-e3ec389076e0.png"
+        "light": "screenshots/github/light-916115c601c5.png",
+        "dark": "screenshots/github/dark-a55637cffe5a.png"
       },
       "updated_at": "2026-12-21T10:45:10Z"
     },
