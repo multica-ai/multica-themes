@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T02:23:00.689Z",
+  "generated_at": "2026-12-24T07:19:53.278Z",
   "themes": [
     {
       "id": "linen",
@@ -205,7 +205,7 @@
       },
       "screenshots": {
         "light": "screenshots/braun/light-ab8f6533ee04.png",
-        "dark": "screenshots/braun/dark-bdcde50d528c.png"
+        "dark": "screenshots/braun/dark-54e9b7cbfbaf.png"
       },
       "updated_at": "2026-11-23T09:02:48Z"
     },
