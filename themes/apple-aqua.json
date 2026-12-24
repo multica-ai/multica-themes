@@ -1,0 +1,8 @@
+{
+  "id": "apple-aqua",
+  "name": "iApple-Aqua",
+  "author": "keepalog",
+  "repo": "huyipeng/multica-theme-apple-aqua",
+  "description": "The classic Mac OS X interface — gel buttons, pinstripes, brushed metal. Inspired by igorfelipeduca/aqua. The original design language belongs to Apple — this is a tribute, not an affiliation.",
+  "modes": ["light", "dark"]
+}
