@@ -1,0 +1,11 @@
+{
+  "id": "satin",
+  "name": "Satin",
+  "author": "Multica",
+  "repo": "multica-ai/multica-satin",
+  "description": "Soft highlights and fine shadows on controls, with Multica’s neutral palette and flat reading surfaces.",
+  "modes": [
+    "light",
+    "dark"
+  ]
+}
