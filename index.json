@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T17:19:25.699Z",
+  "generated_at": "2026-12-24T02:23:00.689Z",
   "themes": [
     {
       "id": "linen",
@@ -104,18 +104,18 @@
         "light",
         "dark"
       ],
-      "version": "1.0.4",
-      "tag": "v1.0.4",
+      "version": "1.0.5",
+      "tag": "v1.0.5",
       "package": {
-        "url": "https://github.com/lthero-big/multica-theme-atelier/releases/download/v1.0.4/theme.zip",
-        "sha256": "650f94e416e516c28a2650db3ae37a46d20f480f39329e7c669ffc7294d6027c",
-        "size": 5923
+        "url": "https://github.com/lthero-big/multica-theme-atelier/releases/download/v1.0.5/theme.zip",
+        "sha256": "35ccca54dc5696ccc7c272c4120473371a52915c32fdadaf2e25c663714573bf",
+        "size": 6339
       },
       "screenshots": {
-        "light": "screenshots/atelier/light-673f59e7fa02.png",
+        "light": "screenshots/atelier/light-16c27c934049.png",
         "dark": "screenshots/atelier/dark-d7c5359613a5.png"
       },
-      "updated_at": "2026-11-16T10:08:28Z"
+      "updated_at": "2026-12-24T02:01:09Z"
     },
     {
       "id": "mavericks",
