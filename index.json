@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T04:20:28.784Z",
+  "generated_at": "2026-12-27T11:23:31.474Z",
   "themes": [
     {
       "id": "linen",
@@ -357,18 +357,18 @@
         "light",
         "dark"
       ],
-      "version": "1.0.0",
-      "tag": "v1.0.0",
+      "version": "1.0.1",
+      "tag": "v1.0.1",
       "package": {
-        "url": "https://github.com/multica-ai/multica-pop/releases/download/v1.0.0/theme.zip",
-        "sha256": "1772705c456ed007c45850736d7d7a614ac3717058a6e84fda6ba145d8584793",
-        "size": 5098
+        "url": "https://github.com/multica-ai/multica-pop/releases/download/v1.0.1/theme.zip",
+        "sha256": "138a8267b536c1ec4ed256ef3bad01e874de667a89e3f07cbc4f69c1f510c238",
+        "size": 5381
       },
       "screenshots": {
-        "light": "screenshots/pop/light-c726a4b1f4d2.png",
-        "dark": "screenshots/pop/dark-1e59a3700ada.png"
+        "light": "screenshots/pop/light-1d18c881d30d.png",
+        "dark": "screenshots/pop/dark-d49efefecf10.png"
       },
-      "updated_at": "2026-12-21T10:44:49Z"
+      "updated_at": "2026-12-27T11:23:11Z"
     },
     {
       "id": "ayu",
@@ -602,18 +602,18 @@
         "light",
         "dark"
       ],
-      "version": "1.0.2",
-      "tag": "v1.0.2",
+      "version": "1.0.3",
+      "tag": "v1.0.3",
       "package": {
-        "url": "https://github.com/multica-ai/multica-satin/releases/download/v1.0.2/theme.zip",
-        "sha256": "72bfcc4bca561e906d598a33521fa7eff65e063243f82ebf35daa04356be3bce",
-        "size": 3849
+        "url": "https://github.com/multica-ai/multica-satin/releases/download/v1.0.3/theme.zip",
+        "sha256": "18535f60851a78bd33ea98c7c65b2e527204c0951514d82f8a3b075189d1f863",
+        "size": 3857
       },
       "screenshots": {
         "light": "screenshots/satin/light-733bec0e2f4e.png",
         "dark": "screenshots/satin/dark-bfc68e8797b2.png"
       },
-      "updated_at": "2026-12-24T09:10:16Z"
+      "updated_at": "2026-12-27T11:21:09Z"
     }
   ]
 }
