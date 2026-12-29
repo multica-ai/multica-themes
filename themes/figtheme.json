@@ -1,0 +1,8 @@
+{
+  "id": "figtheme",
+  "name": "FigTheme",
+  "author": "Fig",
+  "repo": "Wang-Dachu/multica-theme-figtheme",
+  "description": "SpongeBob & Bikini Bottom inspired theme for Multica — airy sunlit sand and lagoon blue in light mode, serene bioluminescent deep-sea night in dark mode.",
+  "modes": ["light", "dark"]
+}
